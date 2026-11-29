@@ -35,6 +35,8 @@ BOT_NAMES = [n.strip().lower() for n in os.getenv("BOT_NAMES", "topishmoq,topish
 BASE = Path(__file__).parent
 RIDDLES_FILE = BASE / "riddles.json"
 DB_FILE = Path(os.getenv("DB_PATH", str(BASE / "bot.db")))
+if not DB_FILE.parent.exists():      # masalan /data disk ulanmagan bo'lsa
+    DB_FILE = BASE / "bot.db"
 
 TEST_SIZE = 10          # test uchun topishmoqlar soni
 DUEL_SIZE = 5           # duelda har bir o'yinchiga beriladigan topishmoqlar soni
@@ -479,7 +481,23 @@ async def group_text(m: Message):
 
 
 # ----------------------------- ishga tushirish -----------------------------
+async def start_web():
+    """Render Web Service port kutadi; UptimeRobot ham shu manzilni ping qiladi."""
+    from aiohttp import web
+
+    async def ok(_):
+        return web.Response(text="OK")
+
+    app = web.Application()
+    app.router.add_get("/", ok)
+    app.router.add_get("/health", ok)
+    runner = web.AppRunner(app)
+    await runner.setup()
+    await web.TCPSite(runner, "0.0.0.0", int(os.getenv("PORT", "10000"))).start()
+
+
 async def main():
+    await start_web()
     dp = Dispatcher()
     dp.include_router(router)
     await bot.delete_webhook(drop_pending_updates=True)
