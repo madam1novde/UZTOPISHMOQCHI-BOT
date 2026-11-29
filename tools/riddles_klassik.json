@@ -1,0 +1,412 @@
+[
+ {
+  "q": "Qancha ko'p olsang, shuncha kattalashadi. Bu nima?",
+  "a": [
+   "chuqur",
+   "o'ra",
+   "handaq"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Har doim kelib turadi, lekin hech qachon kelib yetmaydi. U nima?",
+  "a": [
+   "ertaga"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Meni qancha ko'p olsang, shuncha ko'p ortingda qoladi. Men nimaman?",
+  "a": [
+   "qadam",
+   "iz",
+   "izlar",
+   "qadamlar"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Uni berib bo'ladi, olib bo'ladi, lekin ushlab ham, ko'rib ham bo'lmaydi. Buzilsa, ishonch ketadi. Bu nima?",
+  "a": [
+   "va'da",
+   "vada",
+   "so'z"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Uyi bitta, bolalari son-sanoqsiz, hammasining boshi qizil. Bu nima?",
+  "a": [
+   "gugurt",
+   "gugurt cho'pi"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Kunduz osilib uxlaydi, kechasi uchadi. Qush emas, lekin qanoti bor. Kim u?",
+  "a": [
+   "ko'rshapalak",
+   "yarasa",
+   "kurshapalak"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Ikkita ona, ikkita qiz, lekin hammasi bo'lib uchta odam. Bu qanday bo'lishi mumkin?",
+  "a": [
+   "buvi, ona va qiz",
+   "buvi ona qiz",
+   "buvi qiz nevara",
+   "ona qiz nevara",
+   "buvi ona nevara",
+   "ona qizi uni qizi",
+   "buvi onasi qizi",
+   "buvisi onasi qizi",
+   "buvi, qizi va nevarasi"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Qancha yosh bo'lsa, shuncha baland. Qancha qarisa, shuncha past bo'ladi. Bu nima?",
+  "a": [
+   "sham"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Doim yuradi, lekin joyidan jilmaydi. Nima bu?",
+  "a": [
+   "soat"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "U boshqa narsalarni quritadi, lekin qancha ko'p quritsa, o'zi shuncha ho'l bo'ladi. U nima?",
+  "a": [
+   "sochiq",
+   "sochiq mato",
+   "mato",
+   "ro'mol"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Havoda ham, suvda ham, yerda ham bor. Ko'rinmas, lekin usiz bir daqiqa yashab bo'lmaydi. Nima bu?",
+  "a": [
+   "havo"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Shaharlari bor, odam yo'q. Daryolari bor, suv yo'q. O'rmonlari bor, daraxt yo'q. Bu nima?",
+  "a": [
+   "xarita",
+   "karta"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Uning nomini aytishing bilan buziladi. U nima?",
+  "a": [
+   "sukunat",
+   "sukut",
+   "jimlik"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Ustiga yuz ko'ylak kiygan. Yechgan sari ko'zingdan yosh oqadi. Bu nima?",
+  "a": [
+   "piyoz"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Qish-yoz bir xil yashil turadi, ninasi bor, ammo hech narsa tikmaydi. Bu nima?",
+  "a": [
+   "archa",
+   "qarag'ay",
+   "qaragay",
+   "sarv"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Tishi bor, og'zi yo'q. Sochni tartibga soladi. Bu nima?",
+  "a": [
+   "taroq"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "O'ttiz ikkitasi bir uyda yashaydi, bir-biridan ajralmaydi. Ular nima?",
+  "a": [
+   "tish",
+   "tishlar"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Ikki birodar, bir-birini umr bo'yi ko'rolmaydi, lekin doim birga ishlaydi. Ular kim?",
+  "a": [
+   "ko'z",
+   "ko'zlar"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Uchta olma bor. Ikkitasini olsangiz, sizda nechta olma bo'ladi? (raqam yoki so'z bilan yozing)",
+  "a": [
+   "2",
+   "ikki",
+   "ikkita"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Yilning nechta oyida 28 kun bor?",
+  "a": [
+   "12",
+   "o'n ikki",
+   "on ikki",
+   "hammasida",
+   "barchasida"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "5 ta mushuk 5 ta sichqonni 5 daqiqada tutsa, 100 ta mushuk 100 ta sichqonni necha daqiqada tutadi?",
+  "a": [
+   "5",
+   "besh",
+   "5 daqiqa",
+   "besh daqiqa"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Tilsiz gapiradi, oyoqsiz dunyoni kezadi. Qo'lingdan qo'lingga o'tadi. U nima?",
+  "a": [
+   "kitob",
+   "xat"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Qo'li yo'q, lekin chizadi. Oyog'i yo'q, lekin yuradi. Nima bu?",
+  "a": [
+   "qalam",
+   "ruchka"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Olti oyoqli, ikki qanotli, gulma-gul uchib bol yig'adi. Kim u?",
+  "a": [
+   "asalari",
+   "ari",
+   "asal ari"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Qanotsiz uchadi, oyoqsiz yuguradi, og'izsiz hushtak chaladi. Bu nima?",
+  "a": [
+   "shamol",
+   "bo'ron",
+   "boron"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Hammaga bir xil miqdorda beriladi, kimdir uni behuda sarflaydi, lekin hech kim qaytarib ololmaydi. U nima?",
+  "a": [
+   "vaqt"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Qish kelsa paydo bo'ladi, bahor kelsa yo'qoladi, oppoq, qo'l tegsa eriydi. Nima bu?",
+  "a": [
+   "qor"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Kechasi son-sanoqsiz ko'z bilan qaraydi, lekin hech narsani ko'rmaydi. Bular nima?",
+  "a": [
+   "yulduz",
+   "yulduzlar"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Yorug'lik bo'lsa paydo bo'ladi, o'chsa yo'qoladi. Sen yursang u ham yuradi, lekin uni ushlab bo'lmaydi. U nima?",
+  "a": [
+   "soya"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Qancha yaqinlashsang, shuncha uzoqlashadi. U nima?",
+  "a": [
+   "ufq",
+   "gorizont",
+   "ufk"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Kun bo'yi osmonda yuradi, kechasi uxlaydi. Unga uzoq qarab bo'lmaydi, ko'zing og'riydi. Bu nima?",
+  "a": [
+   "quyosh"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Kechasi yuzi oppoq, ammo o'zi yorug' emas, yorug'likni boshqadan oladi. Bu nima?",
+  "a": [
+   "oy"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Yomg'irdan keyin osmonda paydo bo'ladi, yetti rangli ko'prik, ammo ustidan yurib bo'lmaydi. Bu nima?",
+  "a": [
+   "kamalak"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "To'rtta oyog'i bor, lekin yurmaydi. Ustida odam o'tiradi. Bu nima?",
+  "a": [
+   "stul",
+   "kursi",
+   "o'rindiq"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Bir oyog'i bor, boshiga qalpoq kiygan, yomg'irdan saqlaydi. Bu nima?",
+  "a": [
+   "soyabon",
+   "zont",
+   "zontik"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Bitta ko'zli, ingichka, o'zidan keyin ip tortadi. Bu nima?",
+  "a": [
+   "igna"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Ikki doira, orasida ko'prik, burunda o'tiradi, ko'zni himoya qiladi. Bu nima?",
+  "a": [
+   "ko'zoynak",
+   "kozoynak",
+   "ko'zoynaklar"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Uyni qo'riqlaydi, o'zi esa qo'riqlanmaydi, kalit bilan ochiladi. Bu nima?",
+  "a": [
+   "qulf"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Eng yengil narsa, lekin eng kuchli odam ham uni besh daqiqadan ortiq ushlab tura olmaydi. U nima?",
+  "a": [
+   "nafas"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Qaysi so'z lug'atda ham har doim noto'g'ri yoziladi?",
+  "a": [
+   "noto'g'ri",
+   "noto'gri",
+   "notogri"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Ertalab to'rt oyoqda, tushda ikki oyoqda, kechqurun uch oyoqda yuradi. Bu kim?",
+  "a": [
+   "odam",
+   "inson"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Ikkita natural sonni qo'shsangiz ham, ko'paytirsangiz ham bir xil natija chiqadi. Ular nechaga teng? (bitta raqam yozing)",
+  "a": [
+   "2",
+   "ikki",
+   "ikkita"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Yilning nechta oyida 31 kun bor?",
+  "a": [
+   "7",
+   "yetti"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Kechadan keyingi kun bilan ertadan oldingi kun bir xil. Bu qaysi kun?",
+  "a": [
+   "bugun"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Ikki ota va ikki o'g'il baliq tutdi. Har biri bittadan baliq oldi, jami uchta baliq. Bu qanday bo'lishi mumkin? (kimlar ekanini yozing)",
+  "a": [
+   "bobo ota o'g'il",
+   "bobo ota nevara",
+   "bobo, ota va o'g'il",
+   "bobo o'g'il nevara",
+   "3 kishi",
+   "uch kishi"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Bir kishi kechasi chiroqsiz xonada gugurt, sham va gaz plitasi bor. Avval nimani yoqadi?",
+  "a": [
+   "gugurt"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Tilsiz yig'laydi, oyoqsiz yuguradi, bulutdan tug'iladi. Bu nima?",
+  "a": [
+   "yomg'ir",
+   "yomgir"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Eshakdan kichik, mushukdan katta, sut ichib o'sadi, quloqlari uzun, sakrab yuradi. Bu kim?",
+  "a": [
+   "quyon"
+  ],
+  "c": "klassik"
+ },
+ {
+  "q": "Doim yuqoriga ko'tarilsa, hech qachon pastga tushmaydi. U nima?",
+  "a": [
+   "yosh",
+   "yoshi",
+   "yoshimiz"
+  ],
+  "c": "klassik"
+ }
+]

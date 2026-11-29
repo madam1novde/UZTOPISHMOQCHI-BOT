@@ -313,7 +313,27 @@ def load_riddles() -> list[dict]:
 
 
 RIDDLES = load_riddles()
-log.info("Topishmoqlar soni: %d", len(RIDDLES))
+BY_CAT: dict[str, list[dict]] = {}
+for _r in RIDDLES:
+    BY_CAT.setdefault(_r.get("c", "klassik"), []).append(_r)
+CAT_WEIGHT = {"klassik": 5}      # klassik topishmoqlar tez-tez chiqsin
+log.info("Topishmoqlar soni: %d (%d tur)", len(RIDDLES), len(BY_CAT))
+
+
+def pick_riddles(n: int) -> list[dict]:
+    """Turlar aralash bo'lishi uchun avval tur, keyin shu turdan topishmoq tanlanadi."""
+    cats = list(BY_CAT)
+    weights = [CAT_WEIGHT.get(c, 1) for c in cats]
+    chosen, ids = [], set()
+    want = min(n, len(RIDDLES))
+    for _ in range(5000):
+        if len(chosen) >= want:
+            break
+        r = random.choice(BY_CAT[random.choices(cats, weights)[0]])
+        if id(r) not in ids:
+            ids.add(id(r))
+            chosen.append(r)
+    return chosen
 
 # ----------------------------- baza -----------------------------
 db = sqlite3.connect(DB_FILE, check_same_thread=False)
@@ -601,7 +621,7 @@ async def btn_test(m: Message):
     if uid in sessions or waiting_duel == uid:
         await m.answer(t(lang, "busy"))
         return
-    riddles = random.sample(RIDDLES, min(TEST_SIZE, len(RIDDLES)))
+    riddles = pick_riddles(TEST_SIZE)
     s = Session(uid, display_name(m.from_user), riddles)
     sessions[uid] = s
     async with s.lock:
@@ -636,7 +656,7 @@ async def btn_duel(m: Message):
     opp = waiting_duel
     waiting_duel = None
     opp_name = waiting_name.pop(opp, "?")
-    pool = random.sample(RIDDLES, min(DUEL_SIZE * 2, len(RIDDLES)))
+    pool = pick_riddles(DUEL_SIZE * 2)
     half = max(1, len(pool) // 2)
     duel = Duel(players=(opp, uid), names={opp: opp_name, uid: name})
     s_opp = Session(opp, opp_name, pool[:half], duel=duel)
@@ -793,7 +813,7 @@ async def group_riddle(m: Message):
     if cur and not cur.done:
         await m.answer(t(lang, "group_busy"))
         return
-    gr = GroupRiddle(random.choice(RIDDLES))
+    gr = GroupRiddle(pick_riddles(1)[0])
     group_riddles[m.chat.id] = gr
     await send_human(
         m.chat.id,
