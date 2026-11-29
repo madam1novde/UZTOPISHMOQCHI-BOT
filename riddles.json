@@ -1,26 +1,188 @@
 [
- {"q":"Qancha ko'p olsang, shuncha kattalashadi. Bu nima?","a":["chuqur","o'ra","handaq"]},
- {"q":"Har doim kelib turadi, lekin hech qachon kelib yetmaydi. U nima?","a":["ertaga"]},
- {"q":"Meni qancha ko'p olsang, shuncha ko'p ortingda qoladi. Men nimaman?","a":["qadam","iz","izlar","qadamlar"]},
- {"q":"Uni berib bo'ladi, olib bo'ladi, lekin ushlab ham, ko'rib ham bo'lmaydi. Buzilsa, ishonch ketadi. Bu nima?","a":["va'da","vada","so'z"]},
- {"q":"Uyi bitta, bolalari son-sanoqsiz, hammasining boshi qizil. Bu nima?","a":["gugurt","gugurt cho'pi"]},
- {"q":"Kunduz osilib uxlaydi, kechasi uchadi. Qush emas, lekin qanoti bor. Kim u?","a":["ko'rshapalak","yarasa","kurshapalak"]},
- {"q":"Ikkita ona, ikkita qiz, lekin hammasi bo'lib uchta odam. Bu qanday bo'lishi mumkin?","a":["buvi ona qiz","buvi, ona, qiz","buvi va ona va qiz","buvisi onasi qizi","buvi ona va qiz"]},
- {"q":"Qancha yosh bo'lsa, shuncha baland. Qancha qarisa, shuncha past bo'ladi. Bu nima?","a":["sham"]},
- {"q":"Doim yuradi, lekin joyidan jilmaydi. Nima bu?","a":["soat"]},
- {"q":"U boshqa narsalarni quritadi, lekin qancha ko'p quritsa, o'zi shuncha ho'l bo'ladi. U nima?","a":["sochiq","sochiq mato","mato","ro'mol"]},
- {"q":"Havoda ham, suvda ham, yerda ham bor. Ko'rinmas, lekin usiz bir daqiqa yashab bo'lmaydi. Nima bu?","a":["havo"]},
- {"q":"Shaharlari bor, odam yo'q. Daryolari bor, suv yo'q. O'rmonlari bor, daraxt yo'q. Bu nima?","a":["xarita","karta"]},
- {"q":"Uning nomini aytishing bilan buziladi. U nima?","a":["sukunat","sukut","jimlik"]},
- {"q":"Ustiga yuz ko'ylak kiygan. Yechgan sari ko'zingdan yosh oqadi. Bu nima?","a":["piyoz"]},
- {"q":"Qish-yoz bir xil yashil turadi, ninasi bor, ammo hech narsa tikmaydi. Bu nima?","a":["archa","qarag'ay","qaragay","sarv"]},
- {"q":"Tishi bor, og'zi yo'q. Sochni tartibga soladi. Bu nima?","a":["taroq"]},
- {"q":"O'ttiz ikkitasi bir uyda yashaydi, bir-biridan ajralmaydi. Ular nima?","a":["tish","tishlar"]},
- {"q":"Ikki birodar, bir-birini umr bo'yi ko'rolmaydi, lekin doim birga ishlaydi. Ular kim?","a":["ko'z","ko'zlar"]},
- {"q":"Uchta olma bor. Ikkitasini olsangiz, sizda nechta olma bo'ladi? (raqam yoki so'z bilan yozing)","a":["2","ikki","ikkita"]},
- {"q":"Yilning nechta oyida 28 kun bor?","a":["12","o'n ikki","on ikki","hammasida","barchasida"]},
- {"q":"5 ta mushuk 5 ta sichqonni 5 daqiqada tutsa, 100 ta mushuk 100 ta sichqonni necha daqiqada tutadi?","a":["5","besh","5 daqiqa","besh daqiqa"]},
- {"q":"Tilsiz gapiradi, oyoqsiz dunyoni kezadi. Qo'lingdan qo'lingga o'tadi. U nima?","a":["kitob","xat"]},
- {"q":"Qo'li yo'q, lekin chizadi. Oyog'i yo'q, lekin yuradi. Nima bu?","a":["qalam","ruchka"]},
- {"q":"Olti oyoqli, ikki qanotli, gulma-gul uchib bol yig'adi. Kim u?","a":["asalari","ari","asal ari"]}
+  {
+    "q": "Qancha ko'p olsang, shuncha kattalashadi. Bu nima?",
+    "a": [
+      "chuqur",
+      "o'ra",
+      "handaq"
+    ]
+  },
+  {
+    "q": "Har doim kelib turadi, lekin hech qachon kelib yetmaydi. U nima?",
+    "a": [
+      "ertaga"
+    ]
+  },
+  {
+    "q": "Meni qancha ko'p olsang, shuncha ko'p ortingda qoladi. Men nimaman?",
+    "a": [
+      "qadam",
+      "iz",
+      "izlar",
+      "qadamlar"
+    ]
+  },
+  {
+    "q": "Uni berib bo'ladi, olib bo'ladi, lekin ushlab ham, ko'rib ham bo'lmaydi. Buzilsa, ishonch ketadi. Bu nima?",
+    "a": [
+      "va'da",
+      "vada",
+      "so'z"
+    ]
+  },
+  {
+    "q": "Uyi bitta, bolalari son-sanoqsiz, hammasining boshi qizil. Bu nima?",
+    "a": [
+      "gugurt",
+      "gugurt cho'pi"
+    ]
+  },
+  {
+    "q": "Kunduz osilib uxlaydi, kechasi uchadi. Qush emas, lekin qanoti bor. Kim u?",
+    "a": [
+      "ko'rshapalak",
+      "yarasa",
+      "kurshapalak"
+    ]
+  },
+  {
+    "q": "Ikkita ona, ikkita qiz, lekin hammasi bo'lib uchta odam. Bu qanday bo'lishi mumkin?",
+    "a": [
+      "buvi, ona va qiz",
+      "buvi ona qiz",
+      "buvi qiz nevara",
+      "ona qiz nevara",
+      "buvi ona nevara",
+      "ona qizi uni qizi",
+      "buvi onasi qizi",
+      "buvisi onasi qizi",
+      "buvi, qizi va nevarasi"
+    ]
+  },
+  {
+    "q": "Qancha yosh bo'lsa, shuncha baland. Qancha qarisa, shuncha past bo'ladi. Bu nima?",
+    "a": [
+      "sham"
+    ]
+  },
+  {
+    "q": "Doim yuradi, lekin joyidan jilmaydi. Nima bu?",
+    "a": [
+      "soat"
+    ]
+  },
+  {
+    "q": "U boshqa narsalarni quritadi, lekin qancha ko'p quritsa, o'zi shuncha ho'l bo'ladi. U nima?",
+    "a": [
+      "sochiq",
+      "sochiq mato",
+      "mato",
+      "ro'mol"
+    ]
+  },
+  {
+    "q": "Havoda ham, suvda ham, yerda ham bor. Ko'rinmas, lekin usiz bir daqiqa yashab bo'lmaydi. Nima bu?",
+    "a": [
+      "havo"
+    ]
+  },
+  {
+    "q": "Shaharlari bor, odam yo'q. Daryolari bor, suv yo'q. O'rmonlari bor, daraxt yo'q. Bu nima?",
+    "a": [
+      "xarita",
+      "karta"
+    ]
+  },
+  {
+    "q": "Uning nomini aytishing bilan buziladi. U nima?",
+    "a": [
+      "sukunat",
+      "sukut",
+      "jimlik"
+    ]
+  },
+  {
+    "q": "Ustiga yuz ko'ylak kiygan. Yechgan sari ko'zingdan yosh oqadi. Bu nima?",
+    "a": [
+      "piyoz"
+    ]
+  },
+  {
+    "q": "Qish-yoz bir xil yashil turadi, ninasi bor, ammo hech narsa tikmaydi. Bu nima?",
+    "a": [
+      "archa",
+      "qarag'ay",
+      "qaragay",
+      "sarv"
+    ]
+  },
+  {
+    "q": "Tishi bor, og'zi yo'q. Sochni tartibga soladi. Bu nima?",
+    "a": [
+      "taroq"
+    ]
+  },
+  {
+    "q": "O'ttiz ikkitasi bir uyda yashaydi, bir-biridan ajralmaydi. Ular nima?",
+    "a": [
+      "tish",
+      "tishlar"
+    ]
+  },
+  {
+    "q": "Ikki birodar, bir-birini umr bo'yi ko'rolmaydi, lekin doim birga ishlaydi. Ular kim?",
+    "a": [
+      "ko'z",
+      "ko'zlar"
+    ]
+  },
+  {
+    "q": "Uchta olma bor. Ikkitasini olsangiz, sizda nechta olma bo'ladi? (raqam yoki so'z bilan yozing)",
+    "a": [
+      "2",
+      "ikki",
+      "ikkita"
+    ]
+  },
+  {
+    "q": "Yilning nechta oyida 28 kun bor?",
+    "a": [
+      "12",
+      "o'n ikki",
+      "on ikki",
+      "hammasida",
+      "barchasida"
+    ]
+  },
+  {
+    "q": "5 ta mushuk 5 ta sichqonni 5 daqiqada tutsa, 100 ta mushuk 100 ta sichqonni necha daqiqada tutadi?",
+    "a": [
+      "5",
+      "besh",
+      "5 daqiqa",
+      "besh daqiqa"
+    ]
+  },
+  {
+    "q": "Tilsiz gapiradi, oyoqsiz dunyoni kezadi. Qo'lingdan qo'lingga o'tadi. U nima?",
+    "a": [
+      "kitob",
+      "xat"
+    ]
+  },
+  {
+    "q": "Qo'li yo'q, lekin chizadi. Oyog'i yo'q, lekin yuradi. Nima bu?",
+    "a": [
+      "qalam",
+      "ruchka"
+    ]
+  },
+  {
+    "q": "Olti oyoqli, ikki qanotli, gulma-gul uchib bol yig'adi. Kim u?",
+    "a": [
+      "asalari",
+      "ari",
+      "asal ari"
+    ]
+  }
 ]
